@@ -1,5 +1,11 @@
 # @mongodb-js/agent-engine-chat
 
+## 0.2.0
+
+### Minor Changes
+
+- d36d057: Rename the AgentEngineClientConfig invokeTarget value from "gateway" to "cloud" for a deployed workspace.
+
 ## 0.1.4
 
 ### Patch Changes
